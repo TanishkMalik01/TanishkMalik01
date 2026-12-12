@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="112" viewBox="0 0 920 112" fill="none">
-  <rect x="1" y="1" width="918" height="110" rx="10" fill="#FFFFFF" stroke="#DFD5C4" stroke-width="1"/>
-  <line x1="230" y1="16" x2="230" y2="96" stroke="#ECE4D6" stroke-width="1"/>
-  <line x1="460" y1="16" x2="460" y2="96" stroke="#ECE4D6" stroke-width="1"/>
-  <line x1="690" y1="16" x2="690" y2="96" stroke="#ECE4D6" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="110" viewBox="0 0 920 110" fill="none">
+  <rect x="1" y="1" width="918" height="108" rx="10" fill="#FFFFFF" stroke="#DFD5C4" stroke-width="1"/>
+  <line x1="230" y1="16" x2="230" y2="94" stroke="#ECE4D6" stroke-width="1"/>
+  <line x1="460" y1="16" x2="460" y2="94" stroke="#ECE4D6" stroke-width="1"/>
+  <line x1="690" y1="16" x2="690" y2="94" stroke="#ECE4D6" stroke-width="1"/>
 
   <text x="24" y="34" fill="#9E500A" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">01 // COMPOSITOR</text>
-  <text x="24" y="60" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">Hyprland + Quickshell</text>
-  <text x="24" y="82" fill="#6E6256" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">QML · Wayland · Desktop UI</text>
+  <text x="24" y="59" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">Hyprland + Quickshell</text>
+  <text x="24" y="81" fill="#7D7062" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">QML · Wayland · Desktop UI</text>
 
   <text x="254" y="34" fill="#9E500A" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">02 // AUDIO &amp; BT</text>
-  <text x="254" y="60" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">BlueZ 5 + PipeWire</text>
-  <text x="254" y="82" fill="#6E6256" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">RFCOMM · L2CAP SDP · pactl</text>
+  <text x="254" y="59" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">BlueZ 5 + PipeWire</text>
+  <text x="254" y="81" fill="#7D7062" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">RFCOMM · L2CAP SDP · pactl</text>
 
   <text x="484" y="34" fill="#9E500A" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">03 // ML &amp; XAI</text>
-  <text x="484" y="60" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">XGBoost + SHAP</text>
-  <text x="484" y="82" fill="#6E6256" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">5hmC · LASSO · Streamlit</text>
+  <text x="484" y="59" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">XGBoost + SHAP</text>
+  <text x="484" y="81" fill="#7D7062" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">5hmC · LASSO · Streamlit</text>
 
   <text x="714" y="34" fill="#9E500A" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.2">04 // TOOLCHAIN</text>
-  <text x="714" y="60" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">Rust + Matugen</text>
-  <text x="714" y="82" fill="#6E6256" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">Cargo · VSCodium · Kitty</text>
+  <text x="714" y="59" fill="#1C1814" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="600">Rust + Matugen</text>
+  <text x="714" y="81" fill="#7D7062" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5">Cargo · VSCodium · Kitty</text>
 </svg>
